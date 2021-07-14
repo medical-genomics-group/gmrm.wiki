@@ -14,7 +14,7 @@ multiple compute nodes in a distributed environment through MPI.
 
 We provide an executable for linux-based systems, but we strongly recommend 
 compiling it yourself or getting a system administrator to do that on your 
-behalf. And we provide guidance for doing this in the section [Compiling]
+behalf. And we provide guidance for doing this here: [Compiling](https://github.com/medical-genomics-group/gmrm/wiki/Compilation)
 
 ## Documentation
 
