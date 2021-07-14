@@ -4,8 +4,7 @@ An analysis using `gmrm` has the following steps:
 
 1. Run the model
 2. Estimate the MLMA effects
-3. Convert binary output
-4. Summarise the posterior
+3. Convert binary output to summarise the posterior
 
 **Dataset**
 
@@ -20,7 +19,7 @@ The generation of the data is described in `gmrm/example/data_sim.R`
 ## Running Step 1
 
 We are going to run the model for two traits simultaneously. A full list of options 
-can be found here: [List of Options]()
+can be found here: [List of Options](https://github.com/medical-genomics-group/gmrm/wiki/Full-List-Of-Options)
 
 Assuming Slurm as job scheduler, create a file `test_gmrm.sh` along these lines:
 
