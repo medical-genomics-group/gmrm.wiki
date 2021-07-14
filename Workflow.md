@@ -4,8 +4,8 @@ An analysis using `gmrm` has the following steps:
 
 1. Run the model
 2. Estimate the MLMA effects
-3. convert binary output
-4. summarise the posterior
+3. Convert binary output
+4. Summarise the posterior
 
 **Dataset**
 
