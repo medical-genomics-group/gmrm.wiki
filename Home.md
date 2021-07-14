@@ -53,7 +53,7 @@ downstream analyses.
 snp per posterior sample, this file also needs post-processing in order to be 
 amenable to downstream analyses. 
 
-The output of the second step of 'gmrm' consists of a single file .mlma with
+The output of the second step of `gmrm` consists of a single file .mlma with
 the marginal mixed-linear association model regression coefficient estimates,
 their standard error, the associated t-statistic, and p-value. These markers 
 are in the same order as the .bim file.
