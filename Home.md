@@ -3,7 +3,7 @@ Welcome to the `gmrm` wiki!
 `gmrm` is hybrid-parallel software for a Bayesian grouped mixture of 
 regressions model for genome-wide association studies (GWAS). It is written in 
 C++ using extensive optimisations and code vectorisation. It relies on plink's 
-.bed format. It can handle multiple traits simultaneously. 
+.bed format. It can handle multiple traits [simultaneously](https://github.com/medical-genomics-group/gmrm/wiki/Multitrait-processing-considerations). 
 
 
 ## Getting started
