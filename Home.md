@@ -60,7 +60,7 @@ the marginal mixed-linear association model regression coefficient estimates,
 their standard error, the associated t-statistic, and p-value. These markers 
 are in the same order as the .bim file.
 
-Examples of how to process this output are given on the following page:
+We show how to process this binary output on the following page:
 [Workflow](https://github.com/medical-genomics-group/gmrm/wiki/Workflow)
 
 
