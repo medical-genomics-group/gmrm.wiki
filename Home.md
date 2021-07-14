@@ -36,7 +36,8 @@ effects of other markers within other regions of the genome. Through specifying
 the number of MPI processes used, the data can be divided into user-specified
 genomic segments.
 
-An example of a typical workflow is given on the following page [Workflow](https://github.com/medical-genomics-group/gmrm/wiki/Workflow)
+An example of a typical workflow is given on the following page:
+[Workflow](https://github.com/medical-genomics-group/gmrm/wiki/Workflow)
 
 ## Output
 
@@ -58,6 +59,10 @@ The output of the second step of `gmrm` consists of a single file .mlma with
 the marginal mixed-linear association model regression coefficient estimates,
 their standard error, the associated t-statistic, and p-value. These markers 
 are in the same order as the .bim file.
+
+Examples of how to process this output are given on the following page:
+[Workflow](https://github.com/medical-genomics-group/gmrm/wiki/Workflow)
+
 
 ## Citing
 
