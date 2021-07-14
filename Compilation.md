@@ -1,11 +1,13 @@
-## Compilation 
+## First, clone from github
 
 ```
 git clone https://github.com/medical-genomics-group/gmrm.git
 cd gmrm
 ```
 
-Then, assuming a standard HPC environment, e.g.
+## Then compile
+
+Assuming a standard HPC environment, e.g.
 
 ```
 module load intel intel-mpi boost
