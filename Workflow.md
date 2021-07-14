@@ -33,7 +33,7 @@ Assuming Slurm as job scheduler, create a file `test_gmrm.sh` along these lines:
 
 module load gcc mvapich2 boost
 
-srun $gmrm/bin/gmrm_g \
+srun gmrm \
 --bed-file /path/to/test.bed \
 --dim-file /path/to/test.dim \
 --phen-files /path/to/test1.phen,/path/to/test2.phen \
@@ -68,7 +68,7 @@ Assuming Slurm as job scheduler, create a file `test_mlma.sh` along these lines:
 
 module load gcc mvapich2 boost
 
-srun $gmrm/bin/gmrm_g \
+srun gmrm \
 --bed-file /path/to/test.bed \
 --dim-file /path/to/test.dim \
 --phen-files /path/to/test1.phen,/path/to/test2.phen \
@@ -86,7 +86,7 @@ Then submit it to a slurm scheduler system:
 
 
 
-## Processing Options
+## Full List Of Processing Options
 
 | options              | values                                            | description                                                  |
 | -------------------- | ------------------------------------------------- | ------------------------------------------------------------ |
