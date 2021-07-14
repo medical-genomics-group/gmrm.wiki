@@ -36,6 +36,7 @@ effects of other markers within other regions of the genome. Through specifying
 the number of MPI processes used, the data can be divided into user-specified
 genomic segments.
 
+An example of a typical workflow is given on the following page [Workflow](https://github.com/medical-genomics-group/gmrm/wiki/Workflow)
 
 ## Output
 
