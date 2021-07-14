@@ -111,7 +111,7 @@ This produces a file with three columns:
 - marker number, corresponding to the row of the .bim file
 - effect size estimate of the marker at the iteration
 
-Marker are only included in the file if they were sampled from the non-zero
+Markers are only included in the file if they were sampled from the non-zero
 mixture distribution of their group at each iteration. One can then simply 
 sum the effects for each marker across iterations and divide by the total
 number of iterations to obtain the posterior mean.
