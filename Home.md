@@ -18,7 +18,7 @@ behalf. And we provide guidance for doing this in the section [Compiling]
 
 ## Documentation
 
-'gmrm' has two main steps:
+`gmrm` has two main steps:
 
 - Obtaining a posterior distribution of SNP marker effects, group-specific 
 variance components, and group-specific mixture components within a Bayesian
