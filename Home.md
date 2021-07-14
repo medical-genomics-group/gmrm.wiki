@@ -63,3 +63,5 @@ are in the same order as the .bim file.
 If you find `gmrm` useful for your research, please cite us:
 
 
+We are a small research group and welcome anyone who wishes to assist us in
+the development of this software.
