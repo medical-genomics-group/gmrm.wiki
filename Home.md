@@ -37,7 +37,7 @@ the number of MPI processes used, the data can be divided into user-specified
 genomic segments.
 
 
-## Outputs
+## Output
 
 The output of the first step of `gmrm` consists of: 
 
