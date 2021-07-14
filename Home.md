@@ -1,15 +1,15 @@
 Welcome to the `gmrm` wiki! 
 
-`gmrm` is hybrid-parallel software for Bayesian inference of grouped mixture of 
-regressions models for genome-wide association studies (GWAS). It is written in 
+`gmrm` is hybrid-parallel software for a Bayesian grouped mixture of 
+regressions model for genome-wide association studies (GWAS). It is written in 
 C++ using extensive optimisations and code vectorisation. It relies on plink's 
-.bed format 
+.bed format. It can handle multiple traits simultaneously. 
 
 
 ## Getting started
 
 `gmrm` is designed exclusively for HPC and is best supported by intel compilers 
-on AVX >=2 architectures. It can be used on a single compute node, or across 
+on AVX >=2 architectures. It can be used either on a single compute node, or across 
 multiple compute nodes in a distributed environment through MPI. 
 
 We provide an executable for linux-based systems, but we strongly recommend 
@@ -21,20 +21,20 @@ behalf. And we provide guidance for doing this in the section [Compiling]
 `gmrm` has two main steps:
 
 - Obtaining a posterior distribution of SNP marker effects, group-specific 
-variance components, and group-specific mixture components within a Bayesian
+variance components, and group-specific mixture components with a Bayesian
 grouped mixture of regressions model. The groupings of the SNP markers are
 specified by the user, as is the number of Gaussian mixtures used to estimate
-the SNP marker effects within each group. The posterior mean SNP estimates 
-can be used for genomic prediction and their full posterior distribution can
-be used for Bayesian fine-mapping or probabilistic association testing across 
-the genome.
+the SNP marker effects within each group. Groups are independent. The posterior 
+mean SNP estimates can be used for genomic prediction and their full posterior 
+distribution can be used for Bayesian fine-mapping or probabilistic association 
+testing across the genome.
 
 - Using the Bayesian estimates of the SNP marker effects to obtain approximations
 of frequentist mixed-linear association model test statistics. This yields 
 marginal SNP estimates as markers are tested one-at-a-time adjusting for the 
 effects of other markers within other regions of the genome. Through specifying
 the number of MPI processes used, the data can be divided into user-specified
-segments.
+genomic segments.
 
 
 ## Outputs
