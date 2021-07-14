@@ -9,8 +9,8 @@ An analysis using `gmrm` has the following steps:
 
 **Dataset**
 
-You will find a simulated `test.bed/.bim/.fam` fileset with 20000 markers and 
-10000 individuals in `gmrm/example`.
+You will find a simulated `test.bed/.bim/.fam` fileset with 20,000 markers and 
+10,000 individuals in `gmrm/example`.
 
 We simulated two different phenotypes in `test1.phen` and `test2.phen`. 
 
