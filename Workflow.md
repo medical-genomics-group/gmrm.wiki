@@ -28,7 +28,7 @@ Assuming Slurm as job scheduler, create a file `test_gmrm.sh` along these lines:
 
 #SBATCH --ntasks 5
 #SBATCH --cpus-per-task 4
-#SBATCH --memory 1G
+#SBATCH --mem 1G
 #SBATCH --time 01:00:00
 
 module load gcc mvapich2 boost
