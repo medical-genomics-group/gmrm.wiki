@@ -63,7 +63,7 @@ Assuming Slurm as job scheduler, create a file `test_mlma.sh` along these lines:
 
 #SBATCH --ntasks 5
 #SBATCH --cpus-per-task 4
-#SBATCH --memory 1G
+#SBATCH --mem 1G
 #SBATCH --time 01:00:00
 
 module load gcc mvapich2 boost
@@ -80,7 +80,7 @@ srun gmrm \
 
 Then submit it to a slurm scheduler system:
 
-`sbatch sbatch_mlma.sh`
+`sbatch test_mlma.sh`
 
 
 ## Step 3 - post processing
