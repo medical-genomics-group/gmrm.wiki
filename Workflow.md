@@ -47,7 +47,7 @@ srun gmrm \
 
 Then submit it to a slurm scheduler system:
 
-`sbatch sbatch_gmrm.sh`
+`sbatch test_gmrm.sh`
 
 
 
