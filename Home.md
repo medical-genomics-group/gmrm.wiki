@@ -12,7 +12,8 @@ C++ using extensive optimisations and code vectorisation. It relies on plink's
 on AVX >=2 architectures. It can be used either on a single compute node, or across 
 multiple compute nodes in a distributed environment through MPI. 
 
-We provide an executable for linux-based systems, but we strongly recommend 
+Because MPI set-ups will differ across HPC systems we cannot provide an executable 
+for linux-based systems, and we strongly recommend 
 compiling it yourself or getting a system administrator to do that on your 
 behalf. And we provide guidance for doing this here: [Compiling](https://github.com/medical-genomics-group/gmrm/wiki/Compilation)
 
