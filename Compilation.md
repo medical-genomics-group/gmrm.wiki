@@ -7,7 +7,7 @@ cd gmrm
 
 ## Then compile
 
-Our software requires a compiler and a version of MPI. As there are many versions of MPI (mvapich, intel, openmpi) and many compilers (gcc, intel), systems will differ.
+Our software requires a compiler and a version of MPI. As there are many versions of MPI (mvapich, intel, openmpi) and many compilers (gcc, intel), systems will differ. We have focussed on ensuring our software compiles with gcc > 8 and either MVAPICH2 / OpenMPI, which should cover most HPC environments.
 
 Thus, in the folder setup/ are two example files for assisting in system specific compilation. One can copy these files and specify a file name that best suits the modules available on your HPC system. So if you have gcc and openmpi and wish to compile with these then:
 
